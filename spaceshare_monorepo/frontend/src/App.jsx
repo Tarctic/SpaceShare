@@ -1,4 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar.jsx'
 import Welcome from './pages/Welcome.jsx'
 import Browse from './pages/Browse.jsx'
@@ -44,6 +45,7 @@ export default function App() {
           )}
         </Routes>
       </main>
+      <Analytics />
     </div>
   )
 }
